@@ -4,3 +4,5 @@ dist
 .claude/
 .DS_Store
 .impeccable/config.local.json
+references/*.mp4
+references/*.png
