@@ -1,0 +1,180 @@
+{
+  "recipe": "Garlic onion spaghetti (draft, from our storyboard)",
+  "status": "Draft copy. Team should edit text freely. Keep tips under ~90 characters so they fit in two lines. No em dashes.",
+  "fields": {
+    "step": "order",
+    "id": "stable id used by code",
+    "title": "short step label for the step pill",
+    "tip": "what Kiko says in the bubble",
+    "state": "Kiko state when the tip shows",
+    "chip": "label in the bubble chip",
+    "target": "optional real-world object Kiko looks at (anchor id in Unity)",
+    "hazard": "optional, shows careful state and warning chip",
+    "completion": "how the step completes"
+  },
+  "steps": [
+    {
+      "step": 0,
+      "id": "welcome",
+      "title": "Welcome",
+      "tip": "Hi, I'm Kiko! Let's cook something tasty together.",
+      "state": "tip",
+      "chip": "✦ Kiko",
+      "completion": "tap Next"
+    },
+    {
+      "step": 1,
+      "id": "import",
+      "title": "Find a recipe",
+      "tip": "Found a recipe on Instagram? Share it to me and I'll turn it into steps.",
+      "state": "tip",
+      "chip": "✦ Tip",
+      "completion": "recipe imported"
+    },
+    {
+      "step": 2,
+      "id": "ingredients",
+      "title": "Ingredients",
+      "tip": "Here's everything you need. Check items off as you grab them.",
+      "state": "tip",
+      "chip": "✦ Tip",
+      "completion": "all items checked"
+    },
+    {
+      "step": 3,
+      "id": "select",
+      "title": "Pick a recipe",
+      "tip": "Swipe to pick your recipe. Today we're making pasta!",
+      "state": "tip",
+      "chip": "✦ Tip",
+      "completion": "recipe selected"
+    },
+    {
+      "step": 4,
+      "id": "scan",
+      "title": "Scan kitchen",
+      "tip": "Look around slowly so I can learn your kitchen.",
+      "state": "thinking",
+      "chip": "… Scanning",
+      "completion": "scene scan done"
+    },
+    {
+      "step": 5,
+      "id": "overview",
+      "title": "Overview",
+      "tip": "Heads up: we'll use the stove and a knife. Here's the final dish!",
+      "state": "tip",
+      "chip": "✦ Overview",
+      "completion": "tap Start"
+    },
+    {
+      "step": 6,
+      "id": "fill-water",
+      "title": "Fill the pot",
+      "tip": "Fill your pot about three quarters full with water.",
+      "state": "lookAt",
+      "target": "pot",
+      "chip": "✦ Step 1",
+      "completion": "tap Done"
+    },
+    {
+      "step": 7,
+      "id": "boil",
+      "title": "Boil water",
+      "tip": "Put the pot on high heat. Careful, it gets hot!",
+      "state": "careful",
+      "hazard": "heat",
+      "target": "stove",
+      "chip": "! Careful",
+      "completion": "tap Done"
+    },
+    {
+      "step": 8,
+      "id": "timer",
+      "title": "Timer",
+      "tip": "I started a timer. I'll tell you when the water is ready.",
+      "state": "thinking",
+      "chip": "… 5:00",
+      "completion": "timer ends"
+    },
+    {
+      "step": 9,
+      "id": "boil-check",
+      "title": "Is it boiling?",
+      "tip": "Is the water boiling? Look for big, rolling bubbles.",
+      "state": "unsure",
+      "target": "pot",
+      "chip": "? Check",
+      "completion": "user answers yes"
+    },
+    {
+      "step": 10,
+      "id": "chop-onion",
+      "title": "Chop the onion",
+      "tip": "Follow the glowing lines to chop your onion!",
+      "state": "lookAt",
+      "target": "cutting_board",
+      "hazard": "knife",
+      "chip": "✦ Tip",
+      "completion": "tap Done"
+    },
+    {
+      "step": 11,
+      "id": "saute",
+      "title": "Oil and onions",
+      "tip": "Add a tablespoon of oil, then put the onions in the pan.",
+      "state": "lookAt",
+      "target": "pan",
+      "chip": "✦ Step",
+      "completion": "tap Done"
+    },
+    {
+      "step": 12,
+      "id": "combine",
+      "title": "Pasta and sauce",
+      "tip": "Add the spaghetti and sauce to the pan and toss.",
+      "state": "tip",
+      "target": "pan",
+      "chip": "✦ Step",
+      "completion": "tap Done"
+    },
+    {
+      "step": 13,
+      "id": "plate",
+      "title": "Plating",
+      "tip": "Ready for plating! Here's how it should look.",
+      "state": "tip",
+      "chip": "✦ Almost done",
+      "completion": "tap Done"
+    },
+    {
+      "step": 14,
+      "id": "twist",
+      "title": "Twist",
+      "tip": "Twist your pasta into a little nest for a pretty plate.",
+      "state": "tip",
+      "chip": "✦ Pro tip",
+      "completion": "tap Done"
+    },
+    {
+      "step": 15,
+      "id": "finish",
+      "title": "Done!",
+      "tip": "You did it! How was it?",
+      "state": "celebrate",
+      "chip": "✦ Done",
+      "completion": "rating submitted"
+    }
+  ],
+  "systemLines": {
+    "activate": "Hi! Need a hand?",
+    "unsureGeneric": "Hmm, I didn't catch that. Can you say it again?",
+    "stepDone": [
+      "Nice!",
+      "Great job!",
+      "Perfect!",
+      "You're a natural!"
+    ],
+    "idleNudge": "Ready when you are."
+  }
+}

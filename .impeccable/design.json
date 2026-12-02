@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T19:06:29.079Z",
+  "title": "Design System: Kiko State Field Guide",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Kiko Navy",
+        "canonical": "#2F3A8F",
+        "tonalRamp": [
+          "oklch(15% 0.021 272.6)",
+          "oklch(25% 0.052 272.6)",
+          "oklch(35% 0.087 272.6)",
+          "oklch(48% 0.133 272.6)",
+          "oklch(60% 0.140 272.6)",
+          "oklch(72% 0.098 272.6)",
+          "oklch(84% 0.056 272.6)",
+          "oklch(95% 0.021 272.6)"
+        ]
+      },
+      "navy-deep": {
+        "role": "primary",
+        "displayName": "Deep Navy",
+        "canonical": "#232B73",
+        "tonalRamp": [
+          "oklch(15% 0.018 272.8)",
+          "oklch(25% 0.046 272.8)",
+          "oklch(35% 0.077 272.8)",
+          "oklch(48% 0.117 272.8)",
+          "oklch(60% 0.123 272.8)",
+          "oklch(72% 0.086 272.8)",
+          "oklch(84% 0.049 272.8)",
+          "oklch(95% 0.018 272.8)"
+        ]
+      },
+      "royal": {
+        "role": "primary",
+        "displayName": "Royal Blue",
+        "canonical": "#4351C9",
+        "tonalRamp": [
+          "oklch(15% 0.028 272.6)",
+          "oklch(25% 0.069 272.6)",
+          "oklch(35% 0.116 272.6)",
+          "oklch(48% 0.176 272.6)",
+          "oklch(60% 0.185 272.6)",
+          "oklch(72% 0.129 272.6)",
+          "oklch(84% 0.074 272.6)",
+          "oklch(95% 0.028 272.6)"
+        ]
+      },
+      "lavender": {
+        "role": "secondary",
+        "displayName": "Soft Lavender",
+        "canonical": "#8F9BFF",
+        "tonalRamp": [
+          "oklch(15% 0.022 276.9)",
+          "oklch(25% 0.054 276.9)",
+          "oklch(35% 0.091 276.9)",
+          "oklch(48% 0.138 276.9)",
+          "oklch(60% 0.145 276.9)",
+          "oklch(72% 0.102 276.9)",
+          "oklch(84% 0.058 276.9)",
+          "oklch(95% 0.022 276.9)"
+        ]
+      },
+      "lavender-light": {
+        "role": "secondary",
+        "displayName": "Light Lavender",
+        "canonical": "#B4BCFF",
+        "tonalRamp": [
+          "oklch(15% 0.014 278.8)",
+          "oklch(25% 0.036 278.8)",
+          "oklch(35% 0.059 278.8)",
+          "oklch(48% 0.090 278.8)",
+          "oklch(60% 0.095 278.8)",
+          "oklch(72% 0.066 278.8)",
+          "oklch(84% 0.038 278.8)",
+          "oklch(95% 0.014 278.8)"
+        ]
+      },
+      "periwinkle": {
+        "role": "secondary",
+        "displayName": "Periwinkle",
+        "canonical": "#7E8BFF",
+        "tonalRamp": [
+          "oklch(15% 0.025 276.1)",
+          "oklch(25% 0.064 276.1)",
+          "oklch(35% 0.106 276.1)",
+          "oklch(48% 0.161 276.1)",
+          "oklch(60% 0.170 276.1)",
+          "oklch(72% 0.119 276.1)",
+          "oklch(84% 0.068 276.1)",
+          "oklch(95% 0.025 276.1)"
+        ]
+      },
+      "hat-tint": {
+        "role": "secondary",
+        "displayName": "Hat Tint",
+        "canonical": "#CBD0FF",
+        "tonalRamp": [
+          "oklch(15% 0.010 280.2)",
+          "oklch(25% 0.024 280.2)",
+          "oklch(35% 0.041 280.2)",
+          "oklch(48% 0.062 280.2)",
+          "oklch(60% 0.065 280.2)",
+          "oklch(72% 0.046 280.2)",
+          "oklch(84% 0.026 280.2)",
+          "oklch(95% 0.010 280.2)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Studio Ink",
+        "canonical": "#1E2560",
+        "tonalRamp": [
+          "oklch(15% 0.016 273.2)",
+          "oklch(25% 0.039 273.2)",
+          "oklch(35% 0.065 273.2)",
+          "oklch(48% 0.099 273.2)",
+          "oklch(60% 0.104 273.2)",
+          "oklch(72% 0.073 273.2)",
+          "oklch(84% 0.042 273.2)",
+          "oklch(95% 0.016 273.2)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 89.9)",
+          "oklch(25% 0.000 89.9)",
+          "oklch(35% 0.000 89.9)",
+          "oklch(48% 0.000 89.9)",
+          "oklch(60% 0.000 89.9)",
+          "oklch(72% 0.000 89.9)",
+          "oklch(84% 0.000 89.9)",
+          "oklch(95% 0.000 89.9)"
+        ]
+      },
+      "warning": {
+        "role": "tertiary",
+        "displayName": "Hazard Orange",
+        "canonical": "#FF8A5B",
+        "tonalRamp": [
+          "oklch(15% 0.023 42.0)",
+          "oklch(25% 0.058 42.0)",
+          "oklch(35% 0.097 42.0)",
+          "oklch(48% 0.147 42.0)",
+          "oklch(60% 0.155 42.0)",
+          "oklch(72% 0.109 42.0)",
+          "oklch(84% 0.062 42.0)",
+          "oklch(95% 0.023 42.0)"
+        ]
+      },
+      "success": {
+        "role": "tertiary",
+        "displayName": "Done Green",
+        "canonical": "#5BD68A",
+        "tonalRamp": [
+          "oklch(15% 0.023 153.6)",
+          "oklch(25% 0.058 153.6)",
+          "oklch(35% 0.097 153.6)",
+          "oklch(48% 0.147 153.6)",
+          "oklch(60% 0.155 153.6)",
+          "oklch(72% 0.109 153.6)",
+          "oklch(84% 0.062 153.6)",
+          "oklch(95% 0.023 153.6)"
+        ]
+      },
+      "bg-light": {
+        "role": "neutral",
+        "displayName": "Studio Paper",
+        "canonical": "#F4F5FB",
+        "tonalRamp": [
+          "oklch(15% 0.001 278.6)",
+          "oklch(25% 0.003 278.6)",
+          "oklch(35% 0.005 278.6)",
+          "oklch(48% 0.008 278.6)",
+          "oklch(60% 0.008 278.6)",
+          "oklch(72% 0.006 278.6)",
+          "oklch(84% 0.003 278.6)",
+          "oklch(95% 0.001 278.6)"
+        ]
+      },
+      "bg-dark": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#0B0B0F",
+        "tonalRamp": [
+          "oklch(15% 0.001 285.3)",
+          "oklch(25% 0.003 285.3)",
+          "oklch(35% 0.005 285.3)",
+          "oklch(48% 0.008 285.3)",
+          "oklch(60% 0.009 285.3)",
+          "oklch(72% 0.006 285.3)",
+          "oklch(84% 0.003 285.3)",
+          "oklch(95% 0.001 285.3)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "Kiko in the header only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "State name in the spec panel."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "State and step names in the index."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Spec values and descriptions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase spec field names and type tags."
+      },
+      "tip-body": {
+        "displayName": "Tip Body",
+        "purpose": "Kiko bubble text at the 1080px reference, scaled with cqh."
+      },
+      "chip": {
+        "displayName": "Chip",
+        "purpose": "Bubble chip label at the 1080px reference."
+      }
+    },
+    "shadows": [
+      {
+        "name": "bubble-lift",
+        "value": "0 18px 40px rgba(30,37,96,0.18)",
+        "purpose": "Tip bubble only."
+      },
+      {
+        "name": "selected-lift",
+        "value": "0 2px 8px rgba(30,37,96,0.12)",
+        "purpose": "Selected segment in a segmented control."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ui-quick",
+        "value": "0.2s",
+        "purpose": "Row and hover transitions."
+      },
+      {
+        "name": "ui-standard",
+        "value": "0.35s",
+        "purpose": "Standard UI transitions."
+      },
+      {
+        "name": "ui-emphasis",
+        "value": "0.5s",
+        "purpose": "Emphasised UI moments."
+      },
+      {
+        "name": "typewriter",
+        "value": "45 chars/s",
+        "purpose": "Tip bubble text reveal."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "two-column",
+        "value": "1180px"
+      },
+      {
+        "name": "single-column",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one forward action, such as Activate Kiko.",
+      "html": "<button class=\"ds-btn-primary\">Activate Kiko</button>",
+      "css": ".ds-btn-primary{font:800 13px Nunito,system-ui,sans-serif;padding:8px 14px;border:0;border-radius:999px;background:#2F3A8F;color:#fff;cursor:pointer;transition:background .2s}.ds-btn-primary:hover{background:#4351C9}.ds-btn-primary:focus-visible{outline:2px solid #7E8BFF;outline-offset:2px}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Default control, such as +1 frame.",
+      "html": "<button class=\"ds-btn-quiet\">+1 frame</button>",
+      "css": ".ds-btn-quiet{font:800 13px Nunito,system-ui,sans-serif;padding:8px 14px;border:0;border-radius:999px;background:rgba(30,37,96,.06);color:#1E2560;cursor:pointer;transition:background .2s}.ds-btn-quiet:hover{background:rgba(30,37,96,.1)}.ds-btn-quiet:focus-visible{outline:2px solid #7E8BFF;outline-offset:2px}"
+    },
+    {
+      "name": "Hazard Button",
+      "kind": "button",
+      "refersTo": "button-warn",
+      "description": "Triggers the careful state. Solid orange when on.",
+      "html": "<button class=\"ds-btn-warn\">Hazard!</button>",
+      "css": ".ds-btn-warn{font:800 13px Nunito,system-ui,sans-serif;padding:8px 14px;border:0;border-radius:999px;background:rgba(255,138,91,.16);color:#B8461C;cursor:pointer}.ds-btn-warn:hover,.ds-btn-warn:active{background:#FF8A5B;color:#fff}.ds-btn-warn:focus-visible{outline:2px solid #7E8BFF;outline-offset:2px}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "nav",
+      "refersTo": "segmented-on",
+      "description": "Tabs, background and speed pickers.",
+      "html": "<div class=\"ds-seg\"><button class=\"on\">States</button><button>Recipe run</button></div>",
+      "css": ".ds-seg{display:inline-flex;padding:4px;gap:2px;border-radius:999px;background:rgba(30,37,96,.06);font-family:Nunito,system-ui,sans-serif}.ds-seg button{font:800 14px inherit;font-family:inherit;padding:7px 16px;border:0;border-radius:999px;background:none;color:rgba(30,37,96,.5);cursor:pointer}.ds-seg button:hover{color:#1E2560}.ds-seg button.on{background:#fff;color:#2F3A8F;box-shadow:0 2px 8px rgba(30,37,96,.12)}.ds-seg button:focus-visible{outline:2px solid #7E8BFF;outline-offset:2px}"
+    },
+    {
+      "name": "State Index Row",
+      "kind": "custom",
+      "refersTo": "index-row-active",
+      "description": "Numbered state row that fills as the state plays.",
+      "html": "<button class=\"ds-row\" style=\"--p:.45\"><span class=\"n\">04</span><span class=\"t\">Tip</span><span class=\"g\">…</span><span class=\"tag\">entry + loop</span></button>",
+      "css": ".ds-row{position:relative;overflow:hidden;isolation:isolate;display:grid;grid-template-columns:28px 1fr auto;grid-template-areas:\"n t g\" \"n tag tag\";column-gap:8px;width:250px;text-align:left;padding:9px 12px;border:0;border-radius:16px;background:#fff;color:#1E2560;font-family:Nunito,system-ui,sans-serif;cursor:pointer}.ds-row::before{content:\"\";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(143,155,255,.22),rgba(143,155,255,.08));transform:scaleX(var(--p));transform-origin:left}.ds-row .n{grid-area:n;font-weight:900;font-size:13px}.ds-row .t{grid-area:t;font-weight:800;font-size:15px}.ds-row .g{grid-area:g;font-weight:900;color:#7E8BFF}.ds-row .tag{grid-area:tag;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;opacity:.7}.ds-row:focus-visible{outline:2px solid #7E8BFF;outline-offset:2px}"
+    },
+    {
+      "name": "Tip Bubble",
+      "kind": "card",
+      "refersTo": "tip-chip",
+      "description": "Kiko frosted glass tip bubble with variant chip.",
+      "html": "<div class=\"ds-bubble\"><span class=\"ds-chip\">Step 2</span><p>Tuck your fingertips in like a claw while you slice.</p></div>",
+      "css": ".ds-bubble{max-width:300px;padding:14px 22px 16px 18px;border-radius:20px;background:rgba(255,255,255,.6);border:2px solid rgba(255,255,255,.95);box-shadow:0 18px 40px rgba(30,37,96,.18);backdrop-filter:blur(24px);font-family:Nunito,system-ui,sans-serif}.ds-chip{display:inline-block;background:#2F3A8F;color:#fff;font-weight:800;font-size:12px;padding:3px 10px;border-radius:999px;margin-bottom:6px}.ds-bubble p{margin:0;font-weight:700;font-size:18px;line-height:23px;color:#1E2560}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lavender Studio",
+    "overview": "The site is a soft, top-lit stage where Kiko performs, and everything else is studio lighting. The stage holds the only real depth, colour and motion. The index, controls, motion score and spec panel sit back on a pale lavender-white page, in round heavy type and quiet fills, so the eye always lands on Kiko first.",
+    "keyCharacteristics": [
+      "Kiko on a lit stage is the hero. The UI recedes around it.",
+      "Everything is rounded: Nunito at weights 600 to 900, pill controls, 16 to 36 px corners.",
+      "A cool lavender and navy palette, with warm orange reserved for hazard only.",
+      "Flat UI surfaces. Glass and glow belong to the stage world.",
+      "Exact numbers are shown openly (times, keys, easings), set in a small mono face."
+    ],
+    "rules": [
+      {
+        "name": "The One Warm Colour Rule",
+        "body": "Orange means hazard and nothing else. Never use it for decoration, emphasis or brand accents.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tokens Are the Brand Rule",
+        "body": "Every colour comes from data/kiko-tokens.json, exposed as CSS variables (--navy, --lavender and so on). Never hard-code a new hex in a component.",
+        "section": "colors"
+      },
+      {
+        "name": "The Reference Height Rule",
+        "body": "Anything drawn on the stage is sized in pixels at a 1080px tall reference and converted with cqh units. Never size stage content in page pixels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Stage Owns Depth Rule",
+        "body": "Glass, glow and real shadows belong to Kiko world. Page UI stays flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do read every colour, radius, glass and type value from data/kiko-tokens.json.",
+      "Do keep Kiko as the brightest, most saturated thing on screen.",
+      "Do use Nunito at weight 600 or more for all UI text, and mono only for values and track names.",
+      "Do keep stage content in 1080px reference units converted with cqh.",
+      "Do keep one primary (navy) button visible at a time."
+    ],
+    "donts": [
+      "Don't use orange for anything except hazard, warnings and the playhead.",
+      "Don't add shadows or glass to page panels: the stage owns depth.",
+      "Don't redraw or restyle Kiko. Use kiko-geometry.json.",
+      "Don't echo the cloud character reference video's layout or chrome.",
+      "Don't use em dashes in any UI copy."
+    ]
+  }
+}
